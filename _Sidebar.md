@@ -30,7 +30,7 @@
     * [[Factorial]]
     * [[RPN calculator]]
     * [[Zebra puzzle]]
-
+<!--
   * input and output
       - something about purity
       - formatted output
@@ -64,3 +64,4 @@
   * profiling
 
   * glossary
+-->
